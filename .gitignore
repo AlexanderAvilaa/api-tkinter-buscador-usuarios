@@ -1,0 +1,20 @@
+# Carpetas de PyInstaller
+build/
+dist/
+*.spec
+
+# Entornos virtuales
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Configuración IDE
+.vscode/
+.idea/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
